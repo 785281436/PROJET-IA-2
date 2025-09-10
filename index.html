@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie de Produits</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="title">Galerie de Produits</h1>
+            <button class="theme-toggle" id="themeToggle">
+                <span class="theme-icon">🌙</span>
+            </button>
+        </header>
+
+        <div class="products-grid">
+            <div class="product-card" data-product="1">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=300&fit=crop" alt="Produit 1">
+                    <div class="product-overlay">
+                        <button class="view-details">Voir détails</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Casque Audio Premium</h3>
+                    <p class="product-description">Casque audio haute qualité avec réduction de bruit active</p>
+                    <div class="product-price">299€</div>
+                    <button class="add-to-cart">Ajouter au panier</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-product="2">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=300&fit=crop" alt="Produit 2">
+                    <div class="product-overlay">
+                        <button class="view-details">Voir détails</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Montre Connectée</h3>
+                    <p class="product-description">Montre intelligente avec suivi de santé et notifications</p>
+                    <div class="product-price">199€</div>
+                    <button class="add-to-cart">Ajouter au panier</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-product="3">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=300&fit=crop" alt="Produit 3">
+                    <div class="product-overlay">
+                        <button class="view-details">Voir détails</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Chaussures Sport</h3>
+                    <p class="product-description">Chaussures de sport confortables pour tous types d'activités</p>
+                    <div class="product-price">149€</div>
+                    <button class="add-to-cart">Ajouter au panier</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
